@@ -1,0 +1,20 @@
+{
+  "chain": "base",
+  "chainId": 8453,
+  "explorer": "https://basescan.org",
+  "pool": "0x386eB13D3D8324015Bdc1B0cf3267b75Ceddb00A",
+  "verifier": "0x2D57a33EfCBAeEE738775bB37DCd0dffAde5aF2c",
+  "hasher": "0x5343a2e9B34C1FD85953f11125367529F57f6e72",
+  "token": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+  "tokenSymbol": "USDC",
+  "tokenDecimals": 6,
+  "deployBlock": 49254271,
+  "protocolFeeBps": 300,
+  "maxProtocolFeeBps": 1000,
+  "buryUnder": 3,
+  "buryTimeoutSeconds": 86400,
+  "unlockAfter": 10,
+  "treeLevels": 26,
+  "audited": false,
+  "ceremonyContributions": 1
+}
