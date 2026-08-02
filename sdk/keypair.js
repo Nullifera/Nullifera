@@ -13,6 +13,12 @@ const FIELD =
 
 /// Domain separation, so the two keys derived from one private key can never
 /// collide and neither can be used to recover the other.
+///
+/// THESE TWO STRINGS ARE CONSENSUS, NOT A NAME. They carry the project's
+/// original name and they are staying that way: every key in existence is
+/// derived through them, so editing a character re-derives every pool address
+/// and makes every note already in the pool unreadable to its owner. Rename the
+/// project, never these.
 const ENC_DOMAIN = "PrivateToken8086/enc/v1";
 const TAG_DOMAIN = "PrivateToken8086/tag/v1";
 

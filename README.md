@@ -1,4 +1,6 @@
-# PrivateToken8086
+# Nullifera
+
+**[nullifera.app](https://nullifera.app)**
 
 A shielded pool for stablecoins. You send to an address, the recipient receives, and nothing on chain connects the two wallets.
 

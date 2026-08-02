@@ -1,7 +1,7 @@
 pragma circom 2.1.6;
 
 // ============================================================================
-// transfer.circom — the ZK core of PrivateToken8086
+// transfer.circom — the ZK core of Nullifera
 //
 // ⚠️  COMPILED AND DEPLOYED, AND CARRYING REAL MONEY — BUT UNAUDITED, AND THE
 //     TRUSTED SETUP HAS ONE CONTRIBUTOR. Whoever holds that file can forge a
